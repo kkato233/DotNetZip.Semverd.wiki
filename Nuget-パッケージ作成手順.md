@@ -29,7 +29,10 @@ nuget sign DotNetZip.1.16.1.nupkg -Timestamper http://timestamp.comodoca.com/rfc
 https://github.com/settings/tokens 
 のページへ行き `write:packages` 権限を持った `personal access token (classic)` を発行する。
 
+```
 dotnet nuget add source --username kkato233 --password 「上記で発行したパスワード」 --store-password-in-clear-text --name github_kkato233 "https://nuget.pkg.github.com/kkato233/index.json"
+```
+github nuget パッケージライブラリに公開
 
 ```
 dotnet nuget push "DotNetZip.1.16.1.nupkg"  --api-key 「上記で発行したパスワード」 --source "github_kkato233"
